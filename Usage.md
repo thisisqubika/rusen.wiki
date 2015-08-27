@@ -18,5 +18,5 @@ require 'rusen/middleware/rusen_rack'
 Rails.application.middleware.use Rusen::Middleware::RusenRack, {
     :sender_address => 'oops@moove-it.com',
     :exception_recipients => %w(dev_team@moove-it.com)
-  }
+}
 ```
