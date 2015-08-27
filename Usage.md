@@ -20,3 +20,5 @@ Rails.application.middleware.use Rusen::Middleware::RusenRack, {
     :exception_recipients => %w(dev_team@moove-it.com)
 }
 ```
+
+In the example the smtp settings will be obtained from the Rails configuration, unless you explicit configure them. 
