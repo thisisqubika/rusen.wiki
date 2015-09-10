@@ -1,6 +1,6 @@
-### Usage
+## Usage
 
-On a simple Ruby app you can call it using the following code snippet:
+### General use:
 
 ```ruby
 begin
@@ -10,7 +10,9 @@ rescue Exception => exception
 end
 ```
 
-On Rack applications (like Rails) you can simple use the prebuild middleware like this:
+### Rack-based applications (like Rails):
+
+Pre-build the middleware like this:
 
 ```ruby
 require 'rusen/middleware/rusen_rack'
@@ -21,4 +23,4 @@ Rails.application.middleware.use Rusen::Middleware::RusenRack, {
 }
 ```
 
-In the example the smtp settings will be obtained from the Rails configuration, unless you explicit configure them. 
+In this example, smtp settings will be taken from the Rails configuration, unless you explicitly configure them.
