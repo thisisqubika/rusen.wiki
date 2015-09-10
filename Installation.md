@@ -1,12 +1,12 @@
-h2. Installation
+## Installation
 
-For any ruby project that use Bundler, you can just add the following line in your Gemfile
+Using Bundler, add the following line to your Gemfile:
 
 ```ruby
 gem 'rusen', '~> 0.0.4'
 ```
 
-And then from a console on the project directory run the following command
+Then, run the following command (from the project's base directory):
 
 ```bash
 $> bundle install
